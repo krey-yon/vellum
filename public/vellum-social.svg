@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="630" viewBox="0 0 1200 630" fill="none">
+  <rect width="1200" height="630" fill="#090A14"/>
+  <circle cx="880" cy="300" r="340" fill="#635BFF" fill-opacity=".12"/>
+  <circle cx="880" cy="300" r="250" fill="#635BFF" fill-opacity=".08"/>
+  <g transform="translate(760 170) scale(4)">
+    <path d="M8 13h24l-2.5 27h-19L8 13Z" fill="#635BFF" fill-opacity=".28" stroke="#837CFF" stroke-width="1.5"/>
+    <path d="M14 8h24l-2.5 27h-19L14 8Z" fill="#635BFF" fill-opacity=".56" stroke="#A9A4FF" stroke-width="1.5"/>
+    <path d="M20 3h20l-2 23H22L20 3Z" fill="#817AFF" stroke="#D7D4FF" stroke-width="1.5"/>
+  </g>
+  <text x="100" y="300" fill="#F4F5F8" font-family="Arial, sans-serif" font-size="92" font-weight="700">Vellum</text>
+  <text x="104" y="370" fill="#A4A9BA" font-family="Arial, sans-serif" font-size="31">Thoughts take shape.</text>
+</svg>
